@@ -3,6 +3,7 @@ version: '3'
 services:
   wiki:
     image: requarks/wiki:2
+    init: true
     environment:
       DB_TYPE: postgres
       DB_HOST: db
