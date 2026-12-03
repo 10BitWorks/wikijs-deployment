@@ -2,7 +2,9 @@ version: '3'
 
 services:
   wiki:
-    image: requarks/wiki:2
+    build:
+      context: .
+    image: wiki-10bitworks:2.5.317
     init: true
     environment:
       DB_TYPE: postgres
