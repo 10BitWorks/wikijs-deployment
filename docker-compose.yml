@@ -4,7 +4,7 @@ services:
   wiki:
     build:
       context: .
-    image: wiki-10bitworks:2.5.317
+    image: wiki-10bitworks:2
     init: true
     environment:
       DB_TYPE: postgres
